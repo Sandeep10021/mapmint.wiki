@@ -1,4 +1,3 @@
-# **GSoC'21 : Integrating 3D scene builder as WPS services within MapMint administration User Interface**
 
 ## **Contents**
 1. Introduction
