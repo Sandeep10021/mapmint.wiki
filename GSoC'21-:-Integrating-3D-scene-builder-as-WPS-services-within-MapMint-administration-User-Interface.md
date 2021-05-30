@@ -35,15 +35,15 @@ At present the user can only visualize the 2D datasets and can even generate one
 
 **What I have done during this period?**
 
-- [ ] Introduced myself over the channel and shared my proposal over mailing list for suggestions
-- [ ] Joined MapMint Slack Workspace created by mentors which we will be used as a mode of communication over the GSoC 2021 period
-- [ ] Mentors setup initial video call for primary discussion and explained me about my tasks during Community Bonding Period
-- [ ] Created a wiki page for the project "Integrating 3D scene builder as WPS services within MapMint administration User Interface"
-- [ ] Updated wiki User page and added my personal information [Link]
-- [ ] Updated links on the wiki Google_Summer_of_Code_2021_Accepted page [Link]
-- [ ] Setting up MapMint Developing Environment on my personal system
-- [ ] Gone through documentation for MapMint web application
-- [ ] Discussed with the mentors their expectations over the GSoC 2021 project period
+- [x] Introduced myself over the channel and shared my proposal over mailing list for suggestions
+- [x] Joined MapMint Slack Workspace created by mentors which we will be used as a mode of communication over the GSoC 2021 period
+- [x] Mentors setup initial video call for primary discussion and explained me about my tasks during Community Bonding Period
+- [x] Created a wiki page for the project "Integrating 3D scene builder as WPS services within MapMint administration User Interface"
+- [x] Updated wiki User page and added my personal information [Link]
+- [x] Updated links on the wiki Google_Summer_of_Code_2021_Accepted page [Link]
+- [x] Setting up MapMint Developing Environment on my personal system
+- [x] Gone through documentation for MapMint web application
+- [x] Discussed with the mentors their expectations over the GSoC 2021 project period
 
 **What am I going to achieve for next week?**
 
