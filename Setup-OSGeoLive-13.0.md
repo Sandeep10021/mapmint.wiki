@@ -43,7 +43,7 @@
 ### Running the Virtual Machine
 
 * Now bootup the VM by clicking the Start (green arrow) button
-* Set username and password to 'user' for convenience and proper operation
+* Set username and password to 'user' for convenience and proper operation of all the applications
 
 # Welcome to OSGeoLive 13.0 ! 
 
