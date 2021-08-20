@@ -18,9 +18,9 @@ sudo git clone https://github.com/ZOO-Project/ZOO-Project.git
 cd ZOO-Project
 ```
 
-* Update the content of ```docker-compose.yml``` inside ZOO-Project directory. [(Updated docker-compose.yml)](https://github.com/Sandeep10021/mapmint/blob/master/Extra/docker-compose.yml)
+* Update the content of ```docker-compose.yml``` inside ZOO-Project directory. [(Updated docker-compose.yml)](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Extra/docker-compose.yml)
 
-* Now, update the content of ```main.cfg``` inside ZOO-Project/docker directory. [(Updated main.cfg)](https://github.com/Sandeep10021/mapmint/blob/master/Extra/main.cfg)
+* Now, update the content of ```main.cfg``` inside ZOO-Project/docker directory. [(Updated main.cfg)](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Extra/main.cfg)
 
 ### Clone MapMint Repository inside ZOO-Project Directory
 ```
