@@ -38,25 +38,78 @@ Integrated 3D scene builder as WPS services within MapMint administration User I
 
 Now the user can easily create 3D Point Cloud scene using multiple set of images from the same scene. 3D Point Cloud generation was done using [Structure From Motion](https://github.com/Sandeep10021/mapmint/wiki/StructureFromMotion) algorithm.
 
-![UIView](https://github.com/Sandeep10021/mapmint/blob/master/images/UIView.jpg)
+![UIView](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/images/UIView.jpg)
 <p align="center" ><font size="7"><b>Overview of MapMint UI for 3D Point Cloud Generation</b></font></p>
 
 ### **Future Opportunities**
 With the increase in applications of 3D scene there are huge opportunities coming along with it. One can convert this Point Cloud model into Mesh model and can even color them for presentation. There are various functionality that can be added in order to process the model such as Sharpening, Masking, Smoothing etc. Further one can even extend this 3D scene generation support for raster data as well that can be used in various applications.
 
 ### **Testing 3D Point Cloud Generation**
-* As MapMint User Interface()
-* As Flask Web Application()
+* **As MapMint User Interface**
+> * Setup OSGeoLive 13.0 from [here](https://github.com/Sandeep10021/mapmint/wiki/Setup-OSGeoLive-13.0)
+> * Setup ZOO-Project and MapMint using Docker from [here](https://github.com/Sandeep10021/mapmint/wiki/Setup-ZOO-Project-and-Mapmint-Using-Docker) 
+> * Copy paste the folder ```PC_WPS``` from [here] to ```ZOO-Project/Zoo-project/zoo-services``` directory in order to create WPS services
+> * Next, make an widget similar to others on left hand side of the MapMint UI by making changes in [Skeleton_bs.py](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Final%20Week/Skeleton_bs.py) and [Skeleton_bs.py](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Final%20Week/Skeleton_bs.tmpl) in ```ZOO-Project/mapmint/mapmint-ui/templates``` directory
+> * Copy paste the folder ```PC_Generation``` to ```ZOO-Project/mapmint/public_map/``` directory
+> * Now, finally create the volumne by copy-pasting following code to ```docker-compose.yml``` file
+```
+web:
+    image: httpd:latest
+    ports:
+      - "9000:80"
+    volumes:
+      - ./mapmint/public_map/PointCloud:/usr/local/apache2/htdocs/PointCloud
+      - ./mapmint/public_map/PointCloud/httpd.conf:/usr/local/apache2/conf/httpd.conf
+      - ./mapmint/public_map/PointCloud/upload.py:/usr/local/apache2/cgi-bin/upload.py
 
+  zookernel:
+    build: .
+    image: geolabs/mapmint
+    ports:
+      - "80:80"
+    volumes:
+      - ./mapmint/mapmint-ui/templates/generation_bs.tmpl:/mapmint/mapmint-ui/templates/generation_bs.tmpl
+      - ./zoo-project/zoo-services/PC_WPS/cgi-env/generation.py:/usr/lib/cgi-bin/generation.py  
+      - ./zoo-project/zoo-services/PC_WPS/cgi-env/PointCloud.zcfg:/usr/lib/cgi-bin/PointCloud.zcfg   
+      - ./mapmint/public_map/PC_Generation:/var/www/html/PC_Generation
+      - ./mapmint/public_map/PC_Generation/upload.py:/usr/lib/cgi-bin/upload.py 
+      - ./mapmint:/mapmint
+```
+> * Now you are ready to go !!
+> * Test if the WPS service for Point Cloud generation is running properly by running following url
+```
+GetCapabilities : http://localhost/cgi-bin/zoo_loader.cgi?request=GetCapabilities&service=WPS
+DescribeProcess : http://localhost/cgi-bin/zoo_loader.cgi?request=DescribeProcess&service=WPS&version=1.0.0&Identifier=PointCloud
+```
+> * Now, finally open the MapMint dashboard and enjoy the service!
 
+> * 
+> * 
+* **As Flask Web Application**
+> * Setup OSGeoLive 13.0 from [here](https://github.com/Sandeep10021/mapmint/wiki/Setup-OSGeoLive-13.0)
+> * Clone the Point Clone Generation Repository from [here](https://github.com/Sandeep10021/mapmint/tree/master/GSoC-21/Week%201-9/PointCloudGeneration) 
+> * Install all modules to run this app by running following command
+```
+pip install -r requirements.text
+```
+> * Run app.py file using the following command
+```
+python app.py
+``` 
+> * Go to ```https://localhost:5000``` from any browser and now you can see Point Cloud Generation UI 
+> * Select ```atleast 10 set of images``` to generate 3D Point Cloud and Click ```Submit```
+> * Wait for some time until you receive a message ``` Your Point Cloud has been generated sucessfully! ```
+> * Now your 3D Point Cloud is ready 
+> * Now you can download your 3D Point Cloud file by clicking on ```Download Point Cloud``` button
+> * Also, you can visualize it by clicking on ```Visualize``` button
+> * Alternatively you can also download the 3D Point Cloud file and visualize it in ```Meshlab``` by running the ```meshlab``` command in terminal and selecting downloaded ```merged.ply``` file
 
+### **Working Example**
+Demonstration video about how to use 3D Point Cloud service and UI [Demo](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Week%201-9/PointCloudGeneration.mp4)
 
-
-
-
-
-
-
-
+### **Related Links**
+* **Mapmint Repository :** [Mapmint](https://github.com/Sandeep10021/mapmint)
+* **Zoo-Project Repository :** [ZOO-Project](https://github.com/Sandeep10021/ZOO-Project)
+* **Project's Wiki Page :** [3D Scene Builder as WPS Service](https://wiki.osgeo.org/wiki/GSoC%2721_Integrating_3D_scene_builder_as_WPS_services_within_MapMint_administration_User_Interface)
 
 
