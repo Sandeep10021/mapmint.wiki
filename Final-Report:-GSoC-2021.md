@@ -105,7 +105,7 @@ python app.py
 > * Alternatively you can also download the 3D Point Cloud file and visualize it in ```Meshlab``` by running the ```meshlab``` command in the terminal and selecting downloaded ```merged.ply``` file
 
 ### **Working Example**
-Demonstration video about how to use 3D Point Cloud service and UI [(Demo)](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Week%201-9/PointCloudGeneration.mp4)
+Demonstration video about how to use 3D Point Cloud service and UI [(Demo)](https://drive.google.com/file/d/1ZsurhJ2fp3_wR2_-Mol1I3446dRqIqZi/view?usp=sharing)
 
 ### **Related Links**
 * **Mapmint Repository :** [Mapmint](https://github.com/Sandeep10021/mapmint)
