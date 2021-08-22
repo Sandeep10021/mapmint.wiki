@@ -39,7 +39,7 @@ With the current state of MapMint Software the user can import and store vector 
 ### **Updates in MapMint during GSoC 2021**
 Integrated 3D scene builder as WPS services within MapMint administration User Interface.
 
-Now the user can easily create a 3D Point Cloud scene using multiple sets of images from the same scene. 3D Point Cloud generation was done using [Structure From Motion](https://github.com/Sandeep10021/mapmint/wiki/StructureFromMotion) algorithm.
+Now the user can easily create a 3D Point Cloud scene using multiple sets of images from the same scene. 3D Point Cloud generation was done using [Structure From Motion](https://github.com/Sandeep10021/mapmint/wiki/Structure%20From%20Motion) algorithm.
 
 ![UIView](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/images/UIView.jpg)
 <p align="center" ><font size="7"><b>Overview of MapMint UI for 3D Point Cloud Generation</b></font></p>
