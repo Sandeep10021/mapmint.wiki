@@ -4,8 +4,8 @@
 * Author - [Sandeep Saurav](https://wiki.osgeo.org/wiki/User:SandeepSaurav)
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
 * Mentor 2 - [Rajat Shinde](https://wiki.osgeo.org/wiki/User:RajatShinde)
-* Mentor 3 - [Venkatesh Raghavan](https://wiki.osgeo.org/wiki/User:Venka Venkatesh Raghavan)
-* Mentor 4 - [Sittichai Choosumrong](https://wiki.osgeo.org/wiki/Sittichai_choosumrong Sittichai Choosumrong)
+* Mentor 3 - [Venkatesh Raghavan](https://wiki.osgeo.org/wiki/User:Venka)
+* Mentor 4 - [Sittichai Choosumrong](https://wiki.osgeo.org/wiki/Sittichai_choosumrong)
 * Mentor 5 - Samuel Souk Aoun
 * Organization - [OSGeo](https://www.osgeo.org/)
 * Developer Community - [MapMint](http://www.mapmint.com/), [ZOO-Project](http://www.zoo-project.org/)
