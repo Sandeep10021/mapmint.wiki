@@ -6,7 +6,7 @@
 * Mentor 2 - [Rajat Shinde](https://wiki.osgeo.org/wiki/User:RajatShinde)
 * Mentor 3 - [Venkatesh Raghavan](https://wiki.osgeo.org/wiki/User:Venka)
 * Mentor 4 - [Sittichai Choosumrong](https://wiki.osgeo.org/wiki/Sittichai_choosumrong)
-* Mentor 5 - Samuel Souk Aoun
+* Mentor 5 - [Samuel Souk Aoun](https://github.com/samsouk)
 * Organization - [OSGeo](https://www.osgeo.org/)
 * Developer Community - [MapMint](http://www.mapmint.com/), [ZOO-Project](http://www.zoo-project.org/)
 
