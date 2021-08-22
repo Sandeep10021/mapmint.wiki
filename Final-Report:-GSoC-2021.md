@@ -41,7 +41,7 @@ Integrated 3D scene builder as WPS services within MapMint administration User I
 
 Now the user can easily create a 3D Point Cloud scene using multiple sets of images from the same scene. 3D Point Cloud generation was done using [Structure From Motion](https://github.com/Sandeep10021/mapmint/wiki/Structure%20From%20Motion) algorithm.
 
-![UIView](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/images/UIView.jpg)
+![UIView](https://github.com/Sandeep10021/mapmint/blob/gsoc'2021/GSoC-21/images/UIView.jpg)
 <p align="center" ><font size="7"><b>Overview of MapMint UI for 3D Point Cloud Generation</b></font></p>
 
 ### **Future Opportunities**
@@ -51,20 +51,11 @@ With the increase in applications of 3D scenes, huge opportunities are coming al
 * **As MapMint User Interface**
 > * Setup OSGeoLive 13.0 from [here](https://github.com/Sandeep10021/mapmint/wiki/Setup-OSGeoLive-13.0)
 > * Setup ZOO-Project and MapMint using Docker from [here](https://github.com/Sandeep10021/mapmint/wiki/Setup-ZOO-Project-and-Mapmint-Using-Docker) 
-> * Copy paste the folder ```PC_WPS``` from [here](https://github.com/Sandeep10021/mapmint/tree/master/GSoC-21/Final%20Week) to ```ZOO-Project/Zoo-project/zoo-services``` directory in order to create WPS services
-> * Next, make an widget similar to others on left hand side of the MapMint UI by making changes in [Skeleton_bs.py](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Final%20Week/Skeleton_bs.py) and [Skeleton_bs.py](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Final%20Week/Skeleton_bs.tmpl) in ```ZOO-Project/mapmint/mapmint-ui/templates``` directory
-> * Copy paste the folder ```PC_Generation``` to ```ZOO-Project/mapmint/public_map/``` directory
+> * Copy paste the folder ```PC_WPS``` from [here](https://github.com/Sandeep10021/mapmint) to ```ZOO-Project/Zoo-project/zoo-services``` directory in order to create WPS services
+> * Next, make an widget similar to others on left hand side of the MapMint UI by making changes in [Skeleton_bs.tmpl](https://github.com/Sandeep10021/mapmint/blob/master/Skeleton_bs.tmpl) in ```ZOO-Project/mapmint/mapmint-ui/templates``` directory
+> * Copy paste the folder ```PC_Generation``` from [here](https://github.com/Sandeep10021/mapmint) to ```ZOO-Project/mapmint/public_map/``` directory
 > * Now, finally create the volumne by copy-pasting following code to ```docker-compose.yml``` file
 ```
-web:
-    image: httpd:latest
-    ports:
-      - "9000:80"
-    volumes:
-      - ./mapmint/public_map/PointCloud:/usr/local/apache2/htdocs/PointCloud
-      - ./mapmint/public_map/PointCloud/httpd.conf:/usr/local/apache2/conf/httpd.conf
-      - ./mapmint/public_map/PointCloud/upload.py:/usr/local/apache2/cgi-bin/upload.py
-
   zookernel:
     build: .
     image: geolabs/mapmint
@@ -88,7 +79,7 @@ DescribeProcess: http://localhost/cgi-bin/zoo_loader.cgi?request=DescribeProcess
  
 * **As Flask Web Application**
 > * Setup OSGeoLive 13.0 from [here](https://github.com/Sandeep10021/mapmint/wiki/Setup-OSGeoLive-13.0)
-> * Clone the Point Clone Generation Repository from [here](https://github.com/Sandeep10021/mapmint/tree/master/GSoC-21/Week%201-9/PointCloudGeneration) 
+> * Clone the ```PC_Generation``` repository from [here](https://github.com/Sandeep10021/mapmint) 
 > * Install all modules to run this app by running following command
 ```
 pip install -r requirements.text
