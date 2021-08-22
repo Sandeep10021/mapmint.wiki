@@ -85,9 +85,7 @@ GetCapabilities: http://localhost/cgi-bin/zoo_loader.cgi?request=GetCapabilities
 DescribeProcess: http://localhost/cgi-bin/zoo_loader.cgi?request=DescribeProcess&service=WPS&version=1.0.0&Identifier=PointCloud
 ```
 > * Now, finally open the MapMint dashboard and enjoy the service!
-
-> * 
-> * 
+ 
 * **As Flask Web Application**
 > * Setup OSGeoLive 13.0 from [here](https://github.com/Sandeep10021/mapmint/wiki/Setup-OSGeoLive-13.0)
 > * Clone the Point Clone Generation Repository from [here](https://github.com/Sandeep10021/mapmint/tree/master/GSoC-21/Week%201-9/PointCloudGeneration) 
