@@ -41,9 +41,9 @@ Integrated 3D scene builder as WPS services within MapMint administration User I
 * Created a widget on Mapmint administration UI for users to easily access 3D Point Cloud Generation service
 * Created WPS services to run 3D Point Generation using zoo-service
 * Created some volume to run services and Point Cloud generation smoothly
-* Designed the 3D Point Cloud Generation UI from where user can directly load the images and run the service
-* User can also visualize the generated 3D Point Cloud using the functionality available on UI
-* User can also download the 3D Point Cloud file and can store in local or can visualize using some other software
+* Designed the 3D Point Cloud Generation UI from where the user can directly load the images and run the service
+* Users can also visualize the generated 3D Point Cloud using the functionality available on UI
+* Users can also download the 3D Point Cloud file and can store in local or can visualize using some other software
 
 Now the user can easily create a 3D Point Cloud scene using multiple sets of images from the same scene. 3D Point Cloud generation was done using [Structure From Motion](https://github.com/Sandeep10021/mapmint/wiki/Structure%20From%20Motion) algorithm.
 
