@@ -4,13 +4,16 @@
 * Author - [Sandeep Saurav](https://wiki.osgeo.org/wiki/User:SandeepSaurav)
 * Mentor 1 - [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
 * Mentor 2 - [Rajat Shinde](https://wiki.osgeo.org/wiki/User:RajatShinde)
+* Mentor 3 - [Venkatesh Raghavan](https://wiki.osgeo.org/wiki/User:Venka Venkatesh Raghavan)
+* Mentor 4 - [Sittichai Choosumrong](https://wiki.osgeo.org/wiki/Sittichai_choosumrong Sittichai Choosumrong)
+* Mentor 5 - Samuel Souk Aoun
 * Organization - [OSGeo](https://www.osgeo.org/)
 * Developer Community - [MapMint](http://www.mapmint.com/), [ZOO-Project](http://www.zoo-project.org/)
 
 ### **Abstract**
-MapMint is a geographic information system (GIS) software on the Internet designed to facilitate the deployment of spatial data infrastructures (SDI). MapMint is for individuals and organizations wishing to manage and optimize SDI establishment and deployment of dynamic mapping applications. The application centralizes and simplifies several GIS and WebGIS functionality. The different levels of user rights divide tasks according to the public (system administrators, GIS specialists, GIS technicians, cartographers, webmasters, etc). The SDI comprises users, tools (MapMint web software and MapMint4ME Android app), and the data (currently, images and location ) recorded by the users. MapMint4ME  is an Android app for MapMint web-service which is built on top of the ZOO-Project. The ZOO-Project is an SDI manager which gives the users the capability of building their own map and web applications using Mapserver as the   Open Geospatial Consortium (OGC) services engine. MapMint allows multiple tasks relating to the implementation of an SDI from a modular and user-friendly administration interface.
+MapMint is a geographic information system (GIS) software on the Internet designed to facilitate the deployment of spatial data infrastructures (SDI). MapMint is for individuals and organizations wishing to manage and optimize SDI establishment and deployment of dynamic mapping applications. The application centralizes and simplifies several GIS and WebGIS functionality. The different levels of user rights divide tasks according to the public (system administrators, GIS specialists, GIS technicians, cartographers, webmasters, etc). The SDI comprises users, tools (MapMint web software and MapMint4ME Android app), and the data (currently, images and location ) recorded by the users. MapMint4ME  is an Android app for MapMint web-service which is built on top of the ZOO-Project. The ZOO-Project is an SDI manager which gives the users the capability of building their own map and web applications using Mapserver as the Open Geospatial Consortium (OGC) services engine. MapMint allows multiple tasks relating to the implementation of an SDI from a modular and user-friendly administration interface.
 
-**The user can use MapMint, according to his rights:**
+**The user can use MapMint, according to their rights:**
 > * Import and store vector and raster GIS data
 > * Query database server and WMS / WFS external
 > * Publish geographic data in the form of WMS, WFS, and WMTS
@@ -31,7 +34,7 @@ The project aims to Integrate 3D scene builder as WPS services within MapMint ad
 Over the years, GIS has significantly impacted creating mapping as an essential tool to solve problems. Conventionally, GIS information was based on a two-dimensional recording, which apparently limited its usage in most applications. Incorporating 3D technology in GIS will customize the whole experience, make it more personal and enable detailed visualization. 
 
 ### **MapMint before GSoC 2021**
-With the current state of MapMint Software the user can import and store vector and raster GIS data, visualize, share maps, query database server, and WMS / WFS external, publish geographic data in the form of WMS, WFS, and WMTS, treat and edit data source style, compose and save maps in the form of projects. The interoperability of MapMint is provided by the standards used and implemented. It is thus possible to interact with data and services. MapMint application is not only accessible from a web browser but also a desktop client type QGIS.
+With the current state of MapMint Software the user can import and store vector and raster GIS data, visualize, share maps, query database server, and WMS / WFS external, publish geographic data in the form of WMS, WFS, and WMTS, treat and edit data source style, compose and save maps in the form of projects. The interoperability of MapMint is provided by the standards used and implemented. It is thus possible to interact with data and services. MapMint application is not only accessible from a web browser but also as a desktop client.
 
 ### **Updates in MapMint during GSoC 2021**
 Integrated 3D scene builder as WPS services within MapMint administration User Interface.
@@ -48,7 +51,7 @@ With the increase in applications of 3D scenes, huge opportunities are coming al
 * **As MapMint User Interface**
 > * Setup OSGeoLive 13.0 from [here](https://github.com/Sandeep10021/mapmint/wiki/Setup-OSGeoLive-13.0)
 > * Setup ZOO-Project and MapMint using Docker from [here](https://github.com/Sandeep10021/mapmint/wiki/Setup-ZOO-Project-and-Mapmint-Using-Docker) 
-> * Copy paste the folder ```PC_WPS``` from [here] to ```ZOO-Project/Zoo-project/zoo-services``` directory in order to create WPS services
+> * Copy paste the folder ```PC_WPS``` from [here](https://github.com/Sandeep10021/mapmint/tree/master/GSoC-21/Final%20Week) to ```ZOO-Project/Zoo-project/zoo-services``` directory in order to create WPS services
 > * Next, make an widget similar to others on left hand side of the MapMint UI by making changes in [Skeleton_bs.py](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Final%20Week/Skeleton_bs.py) and [Skeleton_bs.py](https://github.com/Sandeep10021/mapmint/blob/master/GSoC-21/Final%20Week/Skeleton_bs.tmpl) in ```ZOO-Project/mapmint/mapmint-ui/templates``` directory
 > * Copy paste the folder ```PC_Generation``` to ```ZOO-Project/mapmint/public_map/``` directory
 > * Now, finally create the volumne by copy-pasting following code to ```docker-compose.yml``` file
