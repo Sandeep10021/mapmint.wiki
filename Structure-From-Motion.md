@@ -15,6 +15,6 @@ Thereafter, the remaining multiple view images are added to the model one by one
 the added viewpoint image.
 
 <p align="center"><img src="http://theia-sfm.org/_images/incremental_sfm.png"></p>
-<p align="center" ><font size="7"><b>Iterative Reconstruction of Incremental Structure From Fotion</b></font></p>
+<p align="center" ><font size="7"><b>Iterative Reconstruction of Incremental Structure From Motion</b></font></p>
 
 
